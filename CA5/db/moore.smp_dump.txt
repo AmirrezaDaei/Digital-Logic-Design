@@ -1,0 +1,9 @@
+
+State Machine - |moore|cur
+Name cur.F cur.E cur.D cur.C cur.B cur.A 
+cur.A 0 0 0 0 0 0 
+cur.B 0 0 0 0 1 1 
+cur.C 0 0 0 1 0 1 
+cur.D 0 0 1 0 0 1 
+cur.E 0 1 0 0 0 1 
+cur.F 1 0 0 0 0 1 

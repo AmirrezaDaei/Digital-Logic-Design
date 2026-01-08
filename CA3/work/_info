@@ -1,0 +1,371 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vALU1_Q1
+!s110 1764100809
+!i10b 1
+!s100 ]N11Ra2CXcCHE8C<jJdd33
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I`S;bBHmjD6neJaoW45SMf3
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/amir2/Desktop/Programming/Uni/DLD/CA3
+w1764100591
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu1.v
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu1.v
+!i122 59
+Z3 L0 1 19
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1764100809.000000
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu1.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu1.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+n@a@l@u1_@q1
+vALU_Q1
+Z7 !s110 1765348748
+!i10b 1
+!s100 :[l75oR1=RB?BWJ_8>N2>2
+R0
+I@AoZh@5LNYQZBL5oaW40F3
+R1
+R2
+w1764101445
+Z8 8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu.v
+Z9 FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu.v
+!i122 194
+Z10 L0 3 5322
+R4
+r1
+!s85 0
+31
+Z11 !s108 1765348748.000000
+Z12 !s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu.v|
+Z13 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu.v|
+!i113 1
+R5
+R6
+n@a@l@u_@q1
+vALU_Q2
+Z14 !s110 1765348749
+!i10b 1
+!s100 ePd_84^d]nO5F;dT987W70
+R0
+Ik10Kbefm_;d<z76F;AZUD2
+R1
+R2
+w1764179177
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu2.v
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu2.v
+!i122 198
+L0 3 4744
+R4
+r1
+!s85 0
+31
+Z15 !s108 1765348749.000000
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu2.v|
+!i113 1
+R5
+R6
+n@a@l@u_@q2
+vALU_TB
+R7
+!i10b 1
+!s100 _5<ch4^TPEG?LYeU36kXa3
+R0
+I@[WJMY?hk<MIh]Z0_4VHS2
+R1
+R2
+w1764181488
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu_TB.v
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu_TB.v
+!i122 195
+L0 3 23
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu_TB.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu_TB.v|
+!i113 1
+R5
+R6
+n@a@l@u_@t@b
+vdALU_Q1
+!s110 1764101344
+!i10b 1
+!s100 E5LboY=W]5EfEG<>Bj0HO1
+R0
+I5mF]TXG85AN^e<LFj=mzW1
+R1
+R2
+w1764101323
+R8
+R9
+!i122 75
+R10
+R4
+r1
+!s85 0
+31
+!s108 1764101344.000000
+R12
+R13
+!i113 1
+R5
+R6
+nd@a@l@u_@q1
+vDFF
+R14
+!i10b 1
+!s100 9Kc]>n0;m0OTK<i3l8?_:0
+R0
+I?kiJ]4MInDD1eDSO@UPF42
+R1
+R2
+Z16 w1638820552
+Z17 8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/mycells.v
+Z18 FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/mycells.v
+!i122 196
+L0 20 6
+R4
+r1
+!s85 0
+31
+R11
+Z19 !s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/mycells.v|
+Z20 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/mycells.v|
+!i113 1
+R5
+R6
+n@d@f@f
+vDFF_PP0
+R14
+!i10b 1
+!s100 Ig4QjH@^Nee5aAjSWm?Q_2
+R0
+IBDO:oRz0TM1<Xk9_YO06D3
+R1
+R2
+R16
+R17
+R18
+!i122 196
+L0 27 10
+R4
+r1
+!s85 0
+31
+R11
+R19
+R20
+!i113 1
+R5
+R6
+n@d@f@f_@p@p0
+vDFF_PP1
+R14
+!i10b 1
+!s100 UiV@]1Uc:BLDF`BdJoboO2
+R0
+I2hB<IRJhDjn_gl;WmS>P91
+R1
+R2
+R16
+R17
+R18
+!i122 196
+L0 38 10
+R4
+r1
+!s85 0
+31
+R11
+R19
+R20
+!i113 1
+R5
+R6
+n@d@f@f_@p@p1
+vmy_ALU1_Q1
+!s110 1764141840
+!i10b 1
+!s100 AjVZaKlN_3VX^[C:QIQmK2
+R0
+I0@fgPEB8ZbVlUf=ML4mgG3
+R1
+R2
+w1764141833
+Z21 8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu.v
+Z22 FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu.v
+!i122 90
+R3
+R4
+r1
+!s85 0
+31
+!s108 1764141840.000000
+Z23 !s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu.v|
+Z24 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu.v|
+!i113 1
+R5
+R6
+nmy_@a@l@u1_@q1
+vmy_ALU_Q1
+R14
+!i10b 1
+!s100 kVICoCQd7FLOI:@5io[dB3
+R0
+IPW;436kSMfW_IdZg9WXhB0
+R1
+R2
+Z25 w1764180075
+R21
+R22
+!i122 197
+L0 1 18
+R4
+r1
+!s85 0
+31
+R15
+R23
+R24
+!i113 1
+R5
+R6
+nmy_@a@l@u_@q1
+vmy_ALU_Q2
+R14
+!i10b 1
+!s100 6D27I:i8HQjf66PLoCjVj3
+R0
+IaAHGHacN3[HP=e60Z1_G?0
+R1
+R2
+R25
+R21
+R22
+!i122 197
+L0 21 31
+R4
+r1
+!s85 0
+31
+R15
+R23
+R24
+!i113 1
+R5
+R6
+nmy_@a@l@u_@q2
+vNAND
+R14
+!i10b 1
+!s100 iQeT?e=ifMkPc<9Y^9B8e2
+R0
+I2YCTS5T@7J[:S1DE:3:P42
+R1
+R2
+R16
+R17
+R18
+!i122 196
+L0 8 5
+R4
+r1
+!s85 0
+31
+R11
+R19
+R20
+!i113 1
+R5
+R6
+n@n@a@n@d
+vNOR
+R14
+!i10b 1
+!s100 jD8b28P?Y<Be0n5^SEN6T2
+R0
+I89IEjGbk=YXXYUzb8_3cQ1
+R1
+R2
+R16
+R17
+R18
+!i122 196
+L0 14 5
+R4
+r1
+!s85 0
+31
+R11
+R19
+R20
+!i113 1
+R5
+R6
+n@n@o@r
+vNOT
+R14
+!i10b 1
+!s100 3Tm5Z8>`m[E>PKjj4J_TZ3
+R0
+Iz9nBn4aQ<DF:PYkg_5EN@3
+R1
+R2
+R16
+R17
+R18
+!i122 196
+L0 2 5
+R4
+r1
+!s85 0
+31
+R11
+R19
+R20
+!i113 1
+R5
+R6
+n@n@o@t
+vpost_ALU_Q1
+!s110 1764100559
+!i10b 1
+!s100 J]?m]G9<9AfDH?JcX>6JX0
+R0
+I=Pk3oKS^4nMb4?35GV?@d1
+R1
+R2
+w1764100364
+R8
+R9
+!i122 54
+R10
+R4
+r1
+!s85 0
+31
+!s108 1764100559.000000
+R12
+R13
+!i113 1
+R5
+R6
+npost_@a@l@u_@q1

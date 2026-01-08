@@ -1,0 +1,8 @@
+
+State Machine - |mealy|cur
+Name cur.D cur.C cur.B cur.A cur.E 
+cur.A 0 0 0 0 0 
+cur.B 0 0 1 1 0 
+cur.C 0 1 0 1 0 
+cur.D 1 0 0 1 0 
+cur.E 0 0 0 1 1 

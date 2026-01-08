@@ -1,0 +1,42 @@
+C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/Modules.sv {1 {vlog -work work -sv -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/Modules.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module moore_sv
+-- Compiling module mealy_sv
+
+Top level modules:
+	moore_sv
+	mealy_sv
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/Modules.v {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/Modules.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module moore
+-- Compiling module mealy
+
+Top level modules:
+	moore
+	mealy
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/moore.vo {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/moore.vo
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module synthesized_moore
+-- Compiling module hard_block
+
+Top level modules:
+	synthesized_moore
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/TestBenches.sv {1 {vlog -work work -sv -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/TestBenches.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module SeqTB
+
+Top level modules:
+	SeqTB
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/mealy.vo {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA5/mealy.vo
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module synthesized_mealy
+-- Compiling module hard_block
+
+Top level modules:
+	synthesized_mealy
+
+} {} {}}

@@ -1,0 +1,48 @@
+C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu.v {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module my_ALU_Q1
+-- Compiling module my_ALU_Q2
+
+Top level modules:
+	my_ALU_Q1
+	my_ALU_Q2
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu_TB.v {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/Alu_TB.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ALU_TB
+
+Top level modules:
+	ALU_TB
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu.v {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ALU_Q1
+
+Top level modules:
+	ALU_Q1
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/mycells.v {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/mycells.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module NOT
+-- Compiling module NAND
+-- Compiling module NOR
+-- Compiling module DFF
+-- Compiling module DFF_PP0
+-- Compiling module DFF_PP1
+
+Top level modules:
+	NOT
+	NAND
+	NOR
+	DFF
+	DFF_PP0
+	DFF_PP1
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu2.V {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA3/post_alu2.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ALU_Q2
+
+Top level modules:
+	ALU_Q2
+
+} {} {}}

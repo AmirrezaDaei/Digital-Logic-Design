@@ -1,0 +1,23 @@
+`timescale 1ns/1ns
+
+module tri_state_nandTB();
+    wire ww;
+
+    reg aa = 1, bb = 1, cc = 0;
+
+    tri_state_nand uut(aa, bb, cc, ww);
+    initial begin
+        #200 cc = 1;
+	#300 aa = 0;
+    end
+    // initial begin
+    //     repeat(200) #79 aa = ~aa;
+    // end
+    // initial begin
+    //     repeat(200) #131 bb = ~bb;
+    // end    
+    // initial begin
+    //     repeat(200) #197 cc = ~cc;
+    // end
+
+endmodule

@@ -1,0 +1,50 @@
+# Compile of Modules.v was successful.
+# Compile of TestBenches.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.Q5_Q8_Q10_TB
+# vsim -gui work.Q5_Q8_Q10_TB 
+# Start time: 18:16:12 on Dec 16,2025
+# Loading work.Q5_Q8_Q10_TB
+# Loading work.MSRR8_Q5
+# Loading work.MSRR8_Q8
+# Loading work.MSRR8_Q10
+# Loading work.Q4
+# Loading work.DFF
+# Loading work.DFF2
+vsim -gui work.Q5_Q8_Q10_TB
+# End time: 18:16:41 on Dec 16,2025, Elapsed time: 0:00:29
+# Errors: 0, Warnings: 5
+# vsim -gui work.Q5_Q8_Q10_TB 
+# Start time: 18:16:41 on Dec 16,2025
+# Loading work.Q5_Q8_Q10_TB
+# Loading work.MSRR8_Q5
+# Loading work.MSRR8_Q8
+# Loading work.MSRR8_Q10
+# Loading work.Q4
+# Loading work.DFF
+# Loading work.DFF2
+vsim -gui work.Q5_Q8_TB
+# End time: 18:17:06 on Dec 16,2025, Elapsed time: 0:00:25
+# Errors: 0, Warnings: 1
+# vsim -gui work.Q5_Q8_TB 
+# Start time: 18:17:06 on Dec 16,2025
+# Loading work.Q5_Q8_TB
+# Loading work.MSRR8_Q5
+# Loading work.MSRR8_Q8
+# Loading work.Q4
+# Loading work.DFF
+# Compile of Modules.v was successful.
+# Compile of TestBenches.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.Q5_Q8_TB
+# End time: 18:17:24 on Dec 16,2025, Elapsed time: 0:00:18
+# Errors: 0, Warnings: 2
+# vsim -gui work.Q5_Q8_TB 
+# Start time: 18:17:24 on Dec 16,2025
+# Loading work.Q5_Q8_TB
+# Loading work.MSRR8_Q5
+# Loading work.MSRR8_Q8
+# Loading work.Q4
+# Loading work.DFF
+# End time: 19:04:11 on Dec 16,2025, Elapsed time: 0:46:47
+# Errors: 0, Warnings: 2

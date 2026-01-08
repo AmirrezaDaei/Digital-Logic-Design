@@ -1,0 +1,272 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/amir2/Desktop/Programming/Uni/DLD/CA2
+vmux1
+!s110 1761581614
+!i10b 1
+!s100 HH^c@UNEdzMZ0Ife`CW>12
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I1U?:doK=zkEgh<Yko6nIO3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1761581605
+Z3 8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1.v
+Z4 FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1.v
+!i122 43
+Z5 L0 31 9
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1761581614.000000
+Z7 !s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1.v|
+Z8 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1.v|
+!i113 1
+Z9 o-work work
+Z10 tCvgOpt 0
+vMuxIf1_Q1
+Z11 !s110 1761623782
+!i10b 1
+!s100 A7YH6<]8Pb=lklYQm@IB`2
+R1
+II6bLaPO@gU]56X6I[8m^M2
+R2
+R0
+Z12 w1761620627
+R3
+R4
+!i122 125
+R5
+R6
+r1
+!s85 0
+31
+Z13 !s108 1761623782.000000
+R7
+R8
+!i113 1
+R9
+R10
+n@mux@if1_@q1
+vMuxIf1_Q1_TB
+R11
+!i10b 1
+!s100 HHzIcBJEGegE5L1QH^gl:3
+R1
+IXg5[Cj?RV6NCn79V6SH8M1
+R2
+R0
+w1761623175
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1_TB.v
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1_TB.v
+!i122 126
+L0 3 17
+R6
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1_TB.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1_TB.v|
+!i113 1
+R9
+R10
+n@mux@if1_@q1_@t@b
+vMuxIf1_Q2
+R11
+!i10b 1
+!s100 067i@_NL@oNam@@CVYLQl0
+R1
+IR0l8T16;210ge2YaJF3`X3
+R2
+R0
+w1761619178
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q2.v
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q2.v
+!i122 127
+Z14 L0 2 5
+R6
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q2.v|
+!i113 1
+R9
+R10
+n@mux@if1_@q2
+vMuxIf1_Q3
+R11
+!i10b 1
+!s100 H0FzoTKj??4eCU:h<jgDC0
+R1
+I_35KRTi5XJZ8aLmcQznfM0
+R2
+R0
+Z15 w1761621595
+Z16 8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q3.v
+Z17 FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q3.v
+!i122 128
+L0 19 9
+R6
+r1
+!s85 0
+31
+R13
+Z18 !s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q3.v|
+Z19 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q3.v|
+!i113 1
+R9
+R10
+n@mux@if1_@q3
+vMuxIf1_Q3_TB
+R11
+!i10b 1
+!s100 fW6PL1VL9Z_<Z6Hz:5;aH1
+R1
+IjZ]hi;33jV;LQlj4on2CM3
+R2
+R0
+w1761623478
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q3_TB.v
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q3_TB.v
+!i122 129
+Z20 L0 3 16
+R6
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q3_TB.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q3_TB.v|
+!i113 1
+R9
+R10
+n@mux@if1_@q3_@t@b
+vMuxIf1_Q4
+R11
+!i10b 1
+!s100 VmM^?[R8_nS3EH1R2X>Mh2
+R1
+IaXQfDId9n3LZHelhkoNj22
+R2
+R0
+w1761623054
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q4.v
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q4.v
+!i122 130
+R14
+R6
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q4.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q4.v|
+!i113 1
+R9
+R10
+n@mux@if1_@q4
+vMuxIf1_Q5_TB
+!s110 1761623783
+!i10b 1
+!s100 nJ@G00LX9c53ogX3ZedDL0
+R1
+I:8B<@n9fB5Mg5im0Le=Gl2
+R2
+R0
+w1761623778
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q5_TB.v
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q5_TB.v
+!i122 131
+R20
+R6
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q5_TB.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q5_TB.v|
+!i113 1
+R9
+R10
+n@mux@if1_@q5_@t@b
+vnand2
+R11
+!i10b 1
+!s100 amn9QWhXkii1zQ<c[c7WS2
+R1
+IR]=3McDNfe9JO@<TB:;ij2
+R2
+R0
+R12
+R3
+R4
+!i122 125
+L0 3 12
+R6
+r1
+!s85 0
+31
+R13
+R7
+R8
+!i113 1
+R9
+R10
+vnand3
+R11
+!i10b 1
+!s100 HWa?hRon2e4V[g8TX??fE3
+R1
+IGLAj:b?jQ0ezP@lflF;O;3
+R2
+R0
+R12
+R3
+R4
+!i122 125
+L0 16 14
+R6
+r1
+!s85 0
+31
+R13
+R7
+R8
+!i113 1
+R9
+R10
+vTriStateNand
+R11
+!i10b 1
+!s100 SCcHYRB5b0OMiWT51b:Kd2
+R1
+IQj0m93TgO1`8]oReBzd8=3
+R2
+R0
+R15
+R16
+R17
+!i122 128
+L0 3 15
+R6
+r1
+!s85 0
+31
+R13
+R18
+R19
+!i113 1
+R9
+R10
+n@tri@state@nand

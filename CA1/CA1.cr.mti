@@ -1,0 +1,33 @@
+C:/Users/amir2/Desktop/Programming/Uni/DLD/CA1/tri_state_nandTB.v {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA1/tri_state_nandTB.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tri_state_nandTB
+
+Top level modules:
+	tri_state_nandTB
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA1/2_input_nand.v {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA1/2_input_nand.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module nand2
+-- Compiling module nand2gate
+
+Top level modules:
+	nand2
+	nand2gate
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA1/3_input_nand.v {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA1/3_input_nand.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module nand3
+-- Compiling module nand3gate
+
+Top level modules:
+	nand3
+	nand3gate
+
+} {} {}} C:/Users/amir2/Desktop/Programming/Uni/DLD/CA1/2_input_nandTB.v {1 {vlog -work work -stats=none C:/Users/amir2/Desktop/Programming/Uni/DLD/CA1/2_input_nandTB.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module nand2TB
+
+Top level modules:
+	nand2TB
+
+} {} {}}

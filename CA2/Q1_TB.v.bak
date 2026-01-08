@@ -1,0 +1,18 @@
+`timescale 1ns/1ns
+
+module MuxIf1_Q1_TB();
+    supply1 vdd;
+    supply0 gnd;
+    wire yy;
+    reg aa = 1, bb = 1, ss = 1, ee = 1;
+
+    MuxIf1_Q1 uut(aa, bb, ss, ee, yy);
+    
+    initial begin
+        #50 ss = ~ss;
+        #120 ss = ~ss;
+        #240 ee = ~ee;
+        #460 aa = ~aa;
+    end
+
+endmodule

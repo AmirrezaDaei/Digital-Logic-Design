@@ -1,0 +1,469 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vDFF
+Z0 !s110 1765896436
+!i10b 1
+!s100 7N1gBl=Ij`lPdJWKJVDT32
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I^Y^e^`Ih@2fIhWU5hOj=A3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/amir2/Desktop/Programming/Uni/DLD/CA4
+Z4 w1765743711
+Z5 8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/Modules.v
+Z6 FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/Modules.v
+!i122 235
+Z7 L0 43 9
+Z8 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z9 !s108 1765896436.000000
+Z10 !s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/Modules.v|
+Z11 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/Modules.v|
+!i113 1
+Z12 o-work work
+Z13 tCvgOpt 0
+n@d@f@f
+vDFF2
+R0
+!i10b 1
+!s100 z`3IG<2j2A@S?U<kPQUQU0
+R1
+IgMij0R@zaPm>hNjcW4F?80
+R2
+R3
+R4
+R5
+R6
+!i122 235
+L0 71 6
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+n@d@f@f2
+vflip_flop
+!s110 1765742260
+!i10b 1
+!s100 BZDLOd^JE]XPfLQRza1;D0
+R1
+II:32f`:NFU[NDK59f^DMd2
+R2
+R3
+w1765742253
+R5
+R6
+!i122 146
+R7
+R8
+r1
+!s85 0
+31
+!s108 1765742260.000000
+R10
+R11
+!i113 1
+R12
+R13
+vMSRR8_Q10
+R0
+!i10b 1
+!s100 1IdLkM_XGz4[KEf^<F0eQ3
+R1
+ID9oRBE3IF_YhlP<ZUd`X^2
+R2
+R3
+R4
+R5
+R6
+!i122 235
+L0 78 17
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+n@m@s@r@r8_@q10
+vMSRR8_Q5
+R0
+!i10b 1
+!s100 TC30C9>T13YnzSnQmhU^I0
+R1
+IGcbU?NaKDkDaH:>IhJ@Fc3
+R2
+R3
+R4
+R5
+R6
+!i122 235
+L0 25 17
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+n@m@s@r@r8_@q5
+vMSRR8_Q8
+R0
+!i10b 1
+!s100 <U4@U9ELUOG;DR@U:NH7k3
+R1
+ID5AFGn=bNN1g4Jg[6Q^kJ2
+R2
+R3
+R4
+R5
+R6
+!i122 235
+L0 53 17
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+n@m@s@r@r8_@q8
+vQ1
+R0
+!i10b 1
+!s100 ;RM8o9LlLO:FHbRPYH<6_0
+R1
+I6XLnHRR41ZT1g>7CAn2]M3
+R2
+R3
+R4
+R5
+R6
+!i122 235
+L0 4 9
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+n@q1
+vQ1_Q7_TB
+Z14 !s110 1765743122
+!i10b 1
+!s100 ?N<A57dYV2h[eRQ;Ym_iW3
+R1
+IlJmg@RPLmO3?deE2VV^Pl1
+R2
+R3
+Z15 w1765743049
+Z16 8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/TestBenches.v
+Z17 FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/TestBenches.v
+!i122 161
+Z18 L0 3 21
+R8
+r1
+!s85 0
+31
+Z19 !s108 1765743121.000000
+Z20 !s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/TestBenches.v|
+Z21 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/TestBenches.v|
+!i113 1
+R12
+R13
+n@q1_@q7_@t@b
+vQ1_TB
+R0
+!i10b 1
+!s100 zz>4bXo>Njc4?CnNQ_Fz=1
+R1
+I51SYWO1BUB?Z6cBb2C_z11
+R2
+R3
+Z22 w1765743771
+R16
+R17
+!i122 236
+R18
+R8
+r1
+!s85 0
+31
+R9
+R20
+R21
+!i113 1
+R12
+R13
+n@q1_@t@b
+vQ4
+R0
+!i10b 1
+!s100 zC_50g4HFkLWGFBE^9[HB3
+R1
+IC8Y37:<e2PD58l?MgFlB03
+R2
+R3
+R4
+R5
+R6
+!i122 235
+L0 14 10
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+n@q4
+vQ5_Q8_Q10_TB
+R0
+!i10b 1
+!s100 SQzm2g?<=94I]ol5CFkL93
+R1
+IUG]gX?^EzCOAYlU_@9?LW3
+R2
+R3
+R22
+R16
+R17
+!i122 236
+L0 25 35
+R8
+r1
+!s85 0
+31
+R9
+R20
+R21
+!i113 1
+R12
+R13
+n@q5_@q8_@q10_@t@b
+vQ5_Q8_TB
+!s110 1765743612
+!i10b 1
+!s100 ziDn>6dldl>AJD]fQ85`J0
+R1
+Il4:mhCTSH;lJBjE4e;mTE0
+R2
+R3
+w1765743489
+R16
+R17
+!i122 165
+Z23 L0 25 34
+R8
+r1
+!s85 0
+31
+!s108 1765743611.000000
+R20
+R21
+!i113 1
+R12
+R13
+n@q5_@q8_@t@b
+vQ5_TB
+R14
+!i10b 1
+!s100 Vedm];_BkYS3XTz^X9UNK3
+R1
+IESL[<A@GkZW;>AoCSgX5P2
+R2
+R3
+R15
+R16
+R17
+!i122 161
+R23
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R12
+R13
+n@q5_@t@b
+vQ7_Q9_TB
+R0
+!i10b 1
+!s100 NKW^OPLJLR@5fWHE<<Vik2
+R1
+IRmBUCWBfU<>gmNolVa@Xl2
+R2
+R3
+R22
+R16
+R17
+!i122 236
+L0 61 21
+R8
+r1
+!s85 0
+31
+R9
+R20
+R21
+!i113 1
+R12
+R13
+n@q7_@q9_@t@b
+vQ7_TB
+R14
+!i10b 1
+!s100 D_HFhImio?22EGYHCN?KU2
+R1
+I_@VL<PF2Tf4=KeUOn7U?E3
+R2
+R3
+R15
+R16
+R17
+!i122 161
+L0 60 20
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R12
+R13
+n@q7_@t@b
+vTB
+!s110 1765738099
+!i10b 1
+!s100 eF>hl3@KTD9c82j3Ezo8C3
+R1
+IiSgO?;RT7M0NQ5G>XBmPP3
+R2
+R3
+w1765737736
+R16
+R17
+!i122 87
+L0 59 5
+R8
+r1
+!s85 0
+31
+!s108 1765738099.000000
+R20
+R21
+!i113 1
+R12
+R13
+n@t@b
+vtb_UpCounter8
+Z24 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z25 !s110 1765795824
+!i10b 1
+!s100 ;m3]7JcKO4LToib0n7Rkg0
+R1
+IJ4lfo;:Ol7jzIOSd8hlV31
+R2
+S1
+R3
+w1765785585
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/TB.sv
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/TB.sv
+!i122 231
+L0 3 69
+R8
+r1
+!s85 0
+31
+Z26 !s108 1765795824.000000
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/TB.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/TB.sv|
+!i113 1
+Z27 o-work work -sv
+R13
+ntb_@up@counter8
+vup_counter_8b
+R25
+!i10b 1
+!s100 iSBRSX]]me8dkD9khEmnI0
+R1
+IVMLTe6oB`<5BDFKA1Y;AU3
+R2
+R3
+w1765792964
+8C:/Users/amir2/Desktop/Programming/kir.v
+FC:/Users/amir2/Desktop/Programming/kir.v
+!i122 232
+L0 1 28
+R8
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/amir2/Desktop/Programming/kir.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/amir2/Desktop/Programming/kir.v|
+!i113 1
+R12
+R13
+vUpCounter8
+R24
+R25
+!i10b 1
+!s100 3`A@WLK3EQ3OTGcV6]JlT0
+R1
+IOd@UJSB5^Gf6M8k4UaS1A0
+R2
+S1
+R3
+w1765785701
+8C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/test.sv
+FC:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/test.sv
+!i122 230
+L0 1 17
+R8
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/test.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/amir2/Desktop/Programming/Uni/DLD/CA4/test.sv|
+!i113 1
+R27
+R13
+n@up@counter8

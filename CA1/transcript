@@ -1,0 +1,98 @@
+# reading C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini
+# Loading project CA2
+dataset reload -f
+# Dataset not found: 
+dataset reload -f
+# Dataset not found: 
+dataset reload -f
+# Dataset not found: 
+dataset reload -f
+# Dataset not found: 
+dataset reload -f
+# Dataset not found: 
+dataset reload -f
+# Dataset not found: 
+dataset reload -f
+# Dataset not found: 
+dataset reload -f
+# Dataset not found: 
+dataset reload -f
+# Dataset not found: 
+dataset reload -f
+# Dataset not found: 
+# reading C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini
+# Loading project CA2
+# Compile of Q1.v failed with 1 errors.
+dataset reload -f
+# Dataset not found: 
+# Compile of Q1.v was successful.
+dataset reload -f
+# Dataset not found: 
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.MuxIf1_Q1_TB
+# vsim -gui work.MuxIf1_Q1_TB 
+# Start time: 06:30:48 on Oct 25,2025
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# ** Error (suppressible): (vsim-3053) Illegal output or inout port connection for port 'y'.
+#    Time: 0 ns  Iteration: 0  Instance: /MuxIf1_Q1_TB/uut File: C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1_TB.v Line: 7
+# Error loading design
+# End time: 06:30:49 on Oct 25,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 23
+vsim -gui work.MuxIf1_Q1_TB
+# vsim -gui work.MuxIf1_Q1_TB 
+# Start time: 06:31:02 on Oct 25,2025
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# ** Error (suppressible): (vsim-3053) Illegal output or inout port connection for port 'y'.
+#    Time: 0 ns  Iteration: 0  Instance: /MuxIf1_Q1_TB/uut File: C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1_TB.v Line: 7
+# Error loading design
+# End time: 06:31:02 on Oct 25,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 1
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# No Design Loaded!
+vsim -gui work.MuxIf1_Q1_TB
+# vsim -gui work.MuxIf1_Q1_TB 
+# Start time: 06:36:30 on Oct 25,2025
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# ** Error (suppressible): (vsim-3053) Illegal output or inout port connection for port 'y'.
+#    Time: 0 ns  Iteration: 0  Instance: /MuxIf1_Q1_TB/uut File: C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1_TB.v Line: 7
+# Error loading design
+# End time: 06:36:30 on Oct 25,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 3
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# No Design Loaded!
+vsim -gui work.MuxIf1_Q1_TB
+# vsim -gui work.MuxIf1_Q1_TB 
+# Start time: 06:37:27 on Oct 25,2025
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+add wave -position end  sim:/MuxIf1_Q1_TB/yy
+add wave -position end  sim:/MuxIf1_Q1_TB/aa
+add wave -position end  sim:/MuxIf1_Q1_TB/bb
+add wave -position end  sim:/MuxIf1_Q1_TB/ss
+add wave -position end  sim:/MuxIf1_Q1_TB/ee
+run -all
+# End time: 18:00:50 on Oct 25,2025, Elapsed time: 11:23:23
+# Errors: 0, Warnings: 3

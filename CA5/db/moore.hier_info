@@ -1,0 +1,12 @@
+|moore
+serIn => next.E.DATAB
+serIn => Selector1.IN2
+serIn => Selector3.IN1
+serIn => Selector0.IN1
+serIn => Selector2.IN1
+serIn => next.F.DATAB
+clk => cur~1.DATAIN
+rst => cur~3.DATAIN
+detOut <= detOut.DB_MAX_OUTPUT_PORT_TYPE
+
+

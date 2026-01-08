@@ -1,0 +1,392 @@
+dataset reload -f
+# Dataset not found: 
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# No Design Loaded!
+vsim -gui work.MuxIf1_Q1_TB
+# vsim -gui work.MuxIf1_Q1_TB 
+# Start time: 05:40:39 on Oct 28,2025
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# Loading work.nand3
+# Loading work.nand2
+add wave -position end  sim:/MuxIf1_Q1_TB/vdd
+add wave -position end  sim:/MuxIf1_Q1_TB/gnd
+add wave -position end  sim:/MuxIf1_Q1_TB/yy
+add wave -position end  sim:/MuxIf1_Q1_TB/ee
+add wave -position end  sim:/MuxIf1_Q1_TB/aa
+add wave -position end  sim:/MuxIf1_Q1_TB/bb
+add wave -position end  sim:/MuxIf1_Q1_TB/ss
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: amir2  Hostname: AMIRREZALOQ  ProcessID: 20064
+#           Attempting to use alternate WLF file "./wlft9csf8e".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft9csf8e
+run -all
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# Loading work.nand3
+# Loading work.nand2
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+run -all
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# Loading work.nand3
+# Loading work.nand2
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# Loading work.nand3
+# Loading work.nand2
+# ** Error: (vsim-3033) Instantiation of 'MuxIf1_Q2' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /MuxIf1_Q1_TB File: C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1_TB.v Line: 8
+#         Searched libraries:
+#             C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/work
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# 3 compiles, 0 failed with no errors.
+restart -f
+# No Design Loaded!
+vsim -gui work.MuxIf1_Q1_TB
+# vsim -gui work.MuxIf1_Q1_TB 
+# Start time: 05:40:39 on Oct 28,2025
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# Loading work.nand3
+# Loading work.nand2
+# Loading work.MuxIf1_Q2
+# ** Error (suppressible): (vsim-3009) [TSCALE] - Module 'MuxIf1_Q2' does not have a timeunit/timeprecision specification in effect, but other modules do.
+#    Time: 0 ps  Iteration: 0  Instance: /MuxIf1_Q1_TB/uut2 File: C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q2.v
+# Error loading design
+# End time: 06:04:40 on Oct 28,2025, Elapsed time: 0:24:01
+# Errors: 2, Warnings: 3
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# 3 compiles, 0 failed with no errors.
+restart -f
+# No Design Loaded!
+vsim -gui work.MuxIf1_Q1_TB
+# vsim -gui work.MuxIf1_Q1_TB 
+# Start time: 06:05:44 on Oct 28,2025
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# Loading work.nand3
+# Loading work.nand2
+# Loading work.MuxIf1_Q2
+# ** Error (suppressible): (vsim-3009) [TSCALE] - Module 'MuxIf1_Q2' does not have a timeunit/timeprecision specification in effect, but other modules do.
+#    Time: 0 ps  Iteration: 0  Instance: /MuxIf1_Q1_TB/uut2 File: C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q2.v
+# Error loading design
+# End time: 06:05:44 on Oct 28,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 2
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# 3 compiles, 0 failed with no errors.
+restart -f
+# No Design Loaded!
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# 3 compiles, 0 failed with no errors.
+vsim -gui work.MuxIf1_Q1_TB
+# vsim -gui work.MuxIf1_Q1_TB 
+# Start time: 06:10:22 on Oct 28,2025
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# Loading work.nand3
+# Loading work.nand2
+# Loading work.MuxIf1_Q2
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: amir2  Hostname: AMIRREZALOQ  ProcessID: 20064
+#           Attempting to use alternate WLF file "./wlftqgr68k".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftqgr68k
+# Warning in wave window restart: ** UI-Msg: (vish-4014) No objects found matching '/MuxIf1_Q1_TB/yy'. 
+add wave -position end  sim:/MuxIf1_Q1_TB/ee
+add wave -position end  sim:/MuxIf1_Q1_TB/aa
+add wave -position end  sim:/MuxIf1_Q1_TB/bb
+add wave -position end  sim:/MuxIf1_Q1_TB/ss
+add wave -position end  sim:/MuxIf1_Q1_TB/yy1
+add wave -position end  sim:/MuxIf1_Q1_TB/yy2
+run -all
+quit -sim
+# End time: 06:24:48 on Oct 28,2025, Elapsed time: 0:14:26
+# Errors: 0, Warnings: 5
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# 5 compiles, 0 failed with no errors.
+dataset reload -f
+# Dataset not found: 
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v failed with 1 errors.
+# 5 compiles, 1 failed with 1 error.
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# 5 compiles, 0 failed with no errors.
+vsim -gui work.MuxIf1_Q3_TB
+# vsim -gui work.MuxIf1_Q3_TB 
+# Start time: 06:47:42 on Oct 28,2025
+# Loading work.MuxIf1_Q3_TB
+# Loading work.MuxIf1_Q3
+# Loading work.nand2
+# Loading work.TriStateNand
+add wave -position end  sim:/MuxIf1_Q3_TB/aa
+add wave -position end  sim:/MuxIf1_Q3_TB/bb
+add wave -position end  sim:/MuxIf1_Q3_TB/ss
+add wave -position end  sim:/MuxIf1_Q3_TB/oe
+add wave -position end  sim:/MuxIf1_Q3_TB/yy
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: amir2  Hostname: AMIRREZALOQ  ProcessID: 20064
+#           Attempting to use alternate WLF file "./wlft9sa6b4".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft9sa6b4
+run -all
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# 5 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.MuxIf1_Q3_TB
+# Loading work.MuxIf1_Q3
+# Loading work.nand2
+# Loading work.TriStateNand
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# 5 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.MuxIf1_Q3_TB
+# Loading work.MuxIf1_Q3
+# Loading work.nand2
+# Loading work.TriStateNand
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# Compile of Q4.v was successful.
+# 6 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.MuxIf1_Q3_TB
+# Loading work.MuxIf1_Q3
+# Loading work.nand2
+# Loading work.TriStateNand
+# Loading work.MuxIf1_Q4
+# Warning in wave window restart: (vish-4014) No objects found matching '/MuxIf1_Q3_TB/yy'. 
+add wave -position end  sim:/MuxIf1_Q3_TB/aa
+add wave -position end  sim:/MuxIf1_Q3_TB/bb
+add wave -position end  sim:/MuxIf1_Q3_TB/ss
+add wave -position end  sim:/MuxIf1_Q3_TB/oe
+add wave -position end  sim:/MuxIf1_Q3_TB/yy1
+add wave -position end  sim:/MuxIf1_Q3_TB/yy2
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# Compile of Q4.v was successful.
+# 6 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.MuxIf1_Q3_TB
+# Loading work.MuxIf1_Q3
+# Loading work.nand2
+# Loading work.TriStateNand
+# Loading work.MuxIf1_Q4
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v failed with 1 errors.
+# Compile of Q4.v was successful.
+# Compile of Q5_TB.v failed with 1 errors.
+# 7 compiles, 2 failed with 2 errors.
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# Compile of Q4.v was successful.
+# Compile of Q5_TB.v was successful.
+# 7 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.MuxIf1_Q3_TB
+# Loading work.MuxIf1_Q1
+# ** Error (suppressible): (vsim-3009) [TSCALE] - Module 'MuxIf1_Q3_TB' does not have a timeunit/timeprecision specification in effect, but other modules do.
+#    Time: 0 ps  Iteration: 0  Instance: /MuxIf1_Q3_TB/uut1 File: C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1.v
+# Loading work.nand3
+# Loading work.nand2
+# Loading work.MuxIf1_Q3
+# Loading work.TriStateNand
+# Load canceled
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# Compile of Q4.v was successful.
+# Compile of Q5_TB.v was successful.
+# 7 compiles, 0 failed with no errors.
+restart -f
+# No Design Loaded!
+vsim -gui work.MuxIf1_Q5_TB
+# vsim -gui work.MuxIf1_Q5_TB 
+# Start time: 06:47:42 on Oct 28,2025
+# Loading work.MuxIf1_Q5_TB
+# Loading work.MuxIf1_Q1
+# ** Error (suppressible): (vsim-3009) [TSCALE] - Module 'MuxIf1_Q5_TB' does not have a timeunit/timeprecision specification in effect, but other modules do.
+#    Time: 0 ps  Iteration: 0  Instance: /MuxIf1_Q5_TB/uut1 File: C:/Users/amir2/Desktop/Programming/Uni/DLD/CA2/Q1.v
+# Loading work.nand3
+# Loading work.nand2
+# Loading work.MuxIf1_Q3
+# Loading work.TriStateNand
+# Error loading design
+# End time: 07:23:23 on Oct 28,2025, Elapsed time: 0:35:41
+# Errors: 2, Warnings: 2
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# Compile of Q4.v was successful.
+# Compile of Q5_TB.v failed with 2 errors.
+# 7 compiles, 1 failed with 2 errors.
+# Compile of Q1.v was successful.
+# Compile of Q1_TB.v was successful.
+# Compile of Q2.v was successful.
+# Compile of Q3.v was successful.
+# Compile of Q3_TB.v was successful.
+# Compile of Q4.v was successful.
+# Compile of Q5_TB.v was successful.
+# 7 compiles, 0 failed with no errors.
+restart -f
+# No Design Loaded!
+vsim -gui work.MuxIf1_Q5_TB
+# vsim -gui work.MuxIf1_Q5_TB 
+# Start time: 07:26:40 on Oct 28,2025
+# Loading work.MuxIf1_Q5_TB
+# Loading work.MuxIf1_Q1
+# Loading work.nand3
+# Loading work.nand2
+# Loading work.MuxIf1_Q3
+# Loading work.TriStateNand
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: amir2  Hostname: AMIRREZALOQ  ProcessID: 20064
+#           Attempting to use alternate WLF file "./wlftgdh9b8".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftgdh9b8
+# Warning in wave window restart: ** UI-Msg: (vish-4014) No objects found matching '/MuxIf1_Q3_TB/aa'. 
+# Warning in wave window restart: ** UI-Msg: (vish-4014) No objects found matching '/MuxIf1_Q3_TB/bb'. 
+# Warning in wave window restart: ** UI-Msg: (vish-4014) No objects found matching '/MuxIf1_Q3_TB/ss'. 
+# Warning in wave window restart: ** UI-Msg: (vish-4014) No objects found matching '/MuxIf1_Q3_TB/oe'. 
+# Warning in wave window restart: ** UI-Msg: (vish-4014) No objects found matching '/MuxIf1_Q3_TB/yy1'. 
+# Warning in wave window restart: ** UI-Msg: (vish-4014) No objects found matching '/MuxIf1_Q3_TB/yy2'. 
+add wave -position end  sim:/MuxIf1_Q5_TB/aa
+add wave -position end  sim:/MuxIf1_Q5_TB/bb
+add wave -position end  sim:/MuxIf1_Q5_TB/ss
+add wave -position end  sim:/MuxIf1_Q5_TB/oe
+add wave -position end  sim:/MuxIf1_Q5_TB/yy1
+add wave -position end  sim:/MuxIf1_Q5_TB/yy2
+run -all
+vsim -gui work.MuxIf1_Q1_TB
+# End time: 08:09:43 on Oct 28,2025, Elapsed time: 0:43:03
+# Errors: 0, Warnings: 5
+# vsim -gui work.MuxIf1_Q1_TB 
+# Start time: 08:09:43 on Oct 28,2025
+# Loading work.MuxIf1_Q1_TB
+# Loading work.MuxIf1_Q1
+# Loading work.nand3
+# Loading work.nand2
+# Loading work.MuxIf1_Q2
+add wave -position end  sim:/MuxIf1_Q1_TB/ee
+add wave -position end  sim:/MuxIf1_Q1_TB/aa
+add wave -position end  sim:/MuxIf1_Q1_TB/bb
+add wave -position end  sim:/MuxIf1_Q1_TB/ss
+add wave -position end  sim:/MuxIf1_Q1_TB/yy1
+add wave -position end  sim:/MuxIf1_Q1_TB/yy2
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: amir2  Hostname: AMIRREZALOQ  ProcessID: 20064
+#           Attempting to use alternate WLF file "./wlftfwm7ge".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftfwm7ge
+run -all
+vsim -gui work.MuxIf1_Q3_TB
+# End time: 08:14:53 on Oct 28,2025, Elapsed time: 0:05:10
+# Errors: 0, Warnings: 3
+# vsim -gui work.MuxIf1_Q3_TB 
+# Start time: 08:14:53 on Oct 28,2025
+# Loading work.MuxIf1_Q3_TB
+# Loading work.MuxIf1_Q3
+# Loading work.nand2
+# Loading work.TriStateNand
+# Loading work.MuxIf1_Q4
+add wave -position end  sim:/MuxIf1_Q3_TB/aa
+add wave -position end  sim:/MuxIf1_Q3_TB/bb
+add wave -position end  sim:/MuxIf1_Q3_TB/ss
+add wave -position end  sim:/MuxIf1_Q3_TB/oe
+add wave -position end  sim:/MuxIf1_Q3_TB/yy1
+add wave -position end  sim:/MuxIf1_Q3_TB/yy2
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: amir2  Hostname: AMIRREZALOQ  ProcessID: 20064
+#           Attempting to use alternate WLF file "./wlftdwc2jh".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftdwc2jh
+run -all
